@@ -137,27 +137,3 @@ Alternative | Type in | National Mortgage Database   (FHFA)
 </body>
 
 </html>
-
-Example 1
-Name of Dataset (Short Name)	Type in	Credit Risk Insight Servicing McDash (CRISM)
-Short Description of Data (100 words max)	Type in with word limit	The Credit Risk Insight Servicing McDash (CRISM) contains credit bureau data on individual consumers’ credit histories, matched to the mortgage-level McDash servicing data. Borrower credit information is included for the life of the mortgage loan, the six months immediately preceding origination, and the six months immediately following termination. In the event that a borrower has multiple loans that are each tracked in the McDash data (e.g., second mortgage, refinance mortgages), each loan will be matched to the same consumer ID.
-Data Provider	Type in	Equifax
-Website	Type in	
-Access Type	Drop down	Vendor
-AREUEA Contacts		[Xudong An](mailto:Xudong.An@phil.frb.org)
-Category	Drop down	Residential
-Sub-category	Drop down + write-in	Mortgage
-Key words	Type in	Mortgage performance, consumer credit history, credit bureau, McDash, matched, longitudinal data
-Unit of observations	Type in	Loan by month
-Underlying Data Source	Type in	McDash mortgage servicing data assembled by Black Knight (now part of ICE) through its mortgage servicing platform (MSP) and voluntary lender contributions; Equifax credit reports
-Geography	Type in	Entire US; McDash coverage is about 60% of the market.
-Frequency	Drop down	Monthly
-Data update	Drop down	Monthly
-Dates of coverage	Type in	2005 onwards
-Key Variables of Interest	Type in	Original and current mortgage balance, origination date, ZIP code, and payment history, current FICO and Vantage Scores, Equifax’s income estimate, the consumer’s year of birth, and approximately 120 credit history characteristics, such as junior liens, student loan, credit cards, and auto loans.
-Variables Not Reliable/Well-Populated	Type in	Borrower income is estimated. Debt service coverage ratio from McDash is not reliable.
-Advantages	Type in	The data contain not only mortgage performance history but also information of the borrower’s debt of all types and their performance. The Fed also has a match among CRISM, McDash and HMDA.
-Limitations	Type in	It’s a fuzzy match. A match confidence score greater than 0.8 is recommended to use. For the borrower’s other debt, we don’t see interest rates or monthly payment. No property address available. Servicer or lender name anonymized.
-Other Notes	Type in	
-References	Type in	[An, Xudong and Cordell, Larry and Geng, Liang and Lee, Keyoung, 2022. Inequality in the Time of COVID-19: Evidence from Mortgage Delinquency and Forbearance SSRN Working Paper.](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3789349)
-Alternative	Type in	National Mortgage Database (FHFA)
