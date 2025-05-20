@@ -106,17 +106,17 @@ Access   Type | Vendor
 AREUEA   Contacts | [Xudong An](Xudong.An@phil.frb.org)
 Category | Residential
 Sub-category | Mortgage
-Key   words | Mortgage performance, consumer   credit history, credit bureau, McDash, matched, longitudinal data
+Key   words | Mortgage performance, consumer credit history, credit bureau, McDash, matched, longitudinal data
 Unit of observations | Loan by month
 Underlying   Data Source | McDash mortgage servicing data   assembled by Black Knight (now part of ICE) through its mortgage servicing   platform (MSP) and voluntary lender contributions; Equifax credit reports
 Geography | Entire US; McDash coverage is   about 60% of the market.
 Frequency | Monthly
 Data   update | Monthly
 Dates of   coverage | 2005 onwards
-Key   Variables of Interest | Original and current mortgage   balance, origination date, ZIP code, and payment history, current FICO and   Vantage Scores, Equifax’s income estimate, the consumer’s year of birth, and   approximately 120 credit history characteristics, such as junior liens, student   loan, credit cards, and auto loans.
-Variables   Not Reliable/Well-Populated | Borrower income is estimated.   Debt service coverage ratio from McDash is not reliable.
-Advantages | The data contain not only   mortgage performance history but also information of the borrower’s debt of   all types and their performance. The Fed also has a match among CRISM, McDash   and HMDA.
-Limitations | It’s a fuzzy match. A match   confidence score greater than 0.8 is recommended to use. For the borrower’s   other debt, we don’t see interest rates or monthly payment. No property   address available. Servicer or lender name anonymized.
-Other   Notes |  
+Key   Variables of Interest | Original and current mortgage balance, origination date, ZIP code, and payment history, current FICO and   Vantage Scores, Equifax’s income estimate, the consumer’s year of birth, and approximately 120 credit history characteristics, such as junior liens, student   loan, credit cards, and auto loans.
+Variables   Not Reliable/Well-Populated | Borrower income is estimated. Debt service coverage ratio from McDash is not reliable.
+Advantages | The data contain not only   mortgage performance history but also information of the borrower’s debt of   all types and their performance. The Fed also has a match among CRISM, McDash and HMDA.
+Limitations | It’s a fuzzy match. A match confidence score greater than 0.8 is recommended to use. For the borrower’s   other debt, we don’t see interest rates or monthly payment. No property address available. Servicer or lender name anonymized.
+Other Notes |  
 References | [An, Xudong and Cordell, Larry and Geng, Liang and Lee, Keyoung, 2022. Inequality in the Time of COVID-19: Evidence from Mortgage Delinquency and Forbearance SSRN Working Paper.](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3789349).
 Alternative | National Mortgage Database   (FHFA)
